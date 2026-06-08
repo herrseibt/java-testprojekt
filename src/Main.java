@@ -4,6 +4,7 @@ public class Main {
 
         System.out.println("Hallo GitHub!");
         System.out.println("Mein zweiter Commit");
+        System.out.println("Feature-Branch aktiv");
     }
 
 }
